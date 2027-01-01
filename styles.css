@@ -1,0 +1,18 @@
+/* Chỉ ẩn phần tử quảng cáo được nhận diện; không ẩn video/thumbnails thông thường. */
+html.cqyt-enabled #masthead-ad,
+html.cqyt-enabled #player-ads,
+html.cqyt-enabled ytd-ad-slot-renderer,
+html.cqyt-enabled ytd-display-ad-renderer,
+html.cqyt-enabled ytd-promoted-sparkles-web-renderer,
+html.cqyt-enabled ytd-in-feed-ad-layout-renderer,
+html.cqyt-enabled .ytp-ad-overlay-container,
+html.cqyt-enabled .ytp-ad-image-overlay,
+html.cqyt-enabled .ytp-ad-text-overlay,
+html.cqyt-enabled .ytp-ad-module,
+html.cqyt-enabled .video-ads,
+html.cqyt-enabled .ytp-ad-player-overlay,
+html.cqyt-enabled .ytp-ad-player-overlay-instream-info {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
