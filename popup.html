@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chặn QC YouTube</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <div class="brand-row">
+      <img src="icons/logo.svg" alt="" width="36" height="36">
+      <div>
+        <h1>Chặn QC YouTube</h1>
+        <p class="subtitle">Miễn phí · chạy cục bộ</p>
+      </div>
+    </div>
+
+    <div class="status-row">
+      <div>
+        <div id="status-title" class="status-title">Đang kiểm tra…</div>
+        <div id="status-description" class="status-description">Đọc trạng thái tiện ích</div>
+      </div>
+      <button id="toggle" class="toggle" type="button" aria-pressed="true" disabled>
+        <span class="toggle-knob"></span>
+      </button>
+    </div>
+
+    <div class="features">
+      <div><span class="dot"></span> Lọc một số request quảng cáo</div>
+      <div><span class="dot"></span> Dọn dữ liệu quảng cáo của player</div>
+      <div><span class="dot"></span> Tự bấm nút bỏ qua khi có thể</div>
+    </div>
+
+    <p class="note">Nếu vừa bật/tắt, hãy tải lại tab YouTube để áp dụng đầy đủ.</p>
+    <p id="error" class="error" role="status"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
